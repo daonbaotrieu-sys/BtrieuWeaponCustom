@@ -3,7 +3,7 @@ version: '${project.version}'
 main: vn.btrieu.weaponcustom.BtrieuWeaponCustom
 api-version: '1.21'
 authors: [BTrieu]
-description: Custom weapons framework - Solaris melee weapon without active skills.
+description: Custom weapons framework - Solaris with three solar abilities.
 folia-supported: false
 commands:
   bwc:
