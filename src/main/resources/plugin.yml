@@ -3,7 +3,7 @@ version: '${project.version}'
 main: vn.btrieu.weaponcustom.BtrieuWeaponCustom
 api-version: '1.21'
 authors: [BTrieu]
-description: Mythic custom weapons framework - Solaris prototype.
+description: Custom weapons framework - Solaris melee weapon without active skills.
 folia-supported: false
 commands:
   bwc:
