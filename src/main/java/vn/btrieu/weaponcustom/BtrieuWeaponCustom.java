@@ -19,7 +19,7 @@ public final class BtrieuWeaponCustom extends JavaPlugin {
         weaponKey = new NamespacedKey(this, "weapon_id");
         solaris = new SolarisWeapon(this, weaponKey);
         getServer().getPluginManager().registerEvents(solaris, this);
-        getLogger().info("BtrieuWeaponCustom 1.1.0 enabled. Loaded weapon: SOLARIS (no skills)");
+        getLogger().info("BtrieuWeaponCustom 1.2.0 enabled. Loaded weapon: SOLARIS (3 skills)");
     }
 
     @Override
@@ -39,7 +39,7 @@ public final class BtrieuWeaponCustom extends JavaPlugin {
     public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
         if (args.length == 0 || args[0].equalsIgnoreCase("help")) {
             sender.sendMessage(ChatColor.GOLD + "BtrieuWeaponCustom " + ChatColor.GRAY + "| /bwc give <player> solaris | /bwc reload");
-            sender.sendMessage(ChatColor.YELLOW + "Solaris: Kiếm Netherite cận chiến, không có kỹ năng kích hoạt.");
+            sender.sendMessage(ChatColor.YELLOW + "Solaris: Right-click = Solar Rend; Shift + Right-click = Solar Sigil; F = Zenith Nova.");
             return true;
         }
 
