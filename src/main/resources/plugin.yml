@@ -1,0 +1,19 @@
+name: BtrieuWeaponCustom
+version: '${project.version}'
+main: vn.btrieu.weaponcustom.BtrieuWeaponCustom
+api-version: '1.21'
+authors: [BTrieu]
+description: Mythic custom weapons framework - Solaris prototype.
+folia-supported: false
+commands:
+  bwc:
+    description: BtrieuWeaponCustom commands
+    usage: /bwc <give|reload|help>
+    aliases: [btrieuweapon]
+permissions:
+  bwc.use:
+    description: Use BtrieuWeaponCustom weapons
+    default: true
+  bwc.admin:
+    description: Administer BtrieuWeaponCustom
+    default: op
