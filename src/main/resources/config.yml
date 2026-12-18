@@ -1,21 +1,20 @@
-# BtrieuWeaponCustom - Solaris prototype
+# BtrieuWeaponCustom 1.2.0 - Solaris skills
 solaris:
   enabled: true
   damage:
-    solar-pierce: 8.0
-    sun-ring: 5.0
-    ultimate: 13.0
-    mark-bonus: 3.0
+    rend: 7.0
+    sigil: 10.0
+    nova: 14.0
   cooldown-seconds:
-    solar-pierce: 5
-    sun-ring: 12
-    ultimate: 75
+    rend: 6
+    sigil: 16
+    nova: 70
   range:
-    solar-pierce: 16.0
-    sun-ring: 5.0
-    ultimate: 8.0
-  mark-duration-seconds: 6
-  ultimate-charge-ticks: 35
+    rend: 8.0
+    sigil: 5.5
+    nova: 10.0
+  sigil-charge-ticks: 26
+  nova-charge-ticks: 38
   pvp-only: false
   disabled-worlds: []
   model:
