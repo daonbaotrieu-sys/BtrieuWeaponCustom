@@ -1,0 +1,24 @@
+# BtrieuWeaponCustom - Solaris prototype
+solaris:
+  enabled: true
+  damage:
+    solar-pierce: 8.0
+    sun-ring: 5.0
+    ultimate: 13.0
+    mark-bonus: 3.0
+  cooldown-seconds:
+    solar-pierce: 5
+    sun-ring: 12
+    ultimate: 75
+  range:
+    solar-pierce: 16.0
+    sun-ring: 5.0
+    ultimate: 8.0
+  mark-duration-seconds: 6
+  ultimate-charge-ticks: 35
+  pvp-only: false
+  disabled-worlds: []
+  model:
+    enabled: true
+    update-period-ticks: 2
+    view-range: 48.0
