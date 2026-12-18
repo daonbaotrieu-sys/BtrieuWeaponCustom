@@ -28,7 +28,7 @@ jobs:
       - name: Upload plugin JAR
         uses: actions/upload-artifact@v4
         with:
-          name: BtrieuWeaponCustom-1.1.0
-          path: target/BtrieuWeaponCustom-1.1.0.jar
+          name: BtrieuWeaponCustom-1.2.0
+          path: target/BtrieuWeaponCustom-1.2.0.jar
           if-no-files-found: error
           retention-days: 30
